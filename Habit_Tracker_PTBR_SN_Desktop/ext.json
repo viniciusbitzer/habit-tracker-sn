@@ -1,0 +1,9 @@
+{
+  "identifier": "dev.local.habit-tracker.ptbr",
+  "name": "Habit Tracker (Editor)",
+  "content_type": "SN|Component",
+  "area": "editor-editor",
+  "version": "1.0.0",
+  "description": "Rastreador de hábitos para Standard Notes (PT-BR). Instalação local via ZIP para Desktop.",
+  "url": "index.html"
+}
